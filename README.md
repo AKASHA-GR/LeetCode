@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/AKASHA-GR/LeetCode/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/AKASHA-GR/LeetCode/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
@@ -21,4 +22,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0171-excel-sheet-column-number) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/AKASHA-GR/LeetCode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
