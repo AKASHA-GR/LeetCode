@@ -1,19 +1,12 @@
 class Solution {
     public int singleNumber(int[] nums) {
 
-        HashMap<Integer, Integer> check = new HashMap<>();
+        int result = 0;
 
         for(int num:nums){
-            check.put(num,check.getOrDefault(num,0)+1);
+            result = result ^ num;
         }
 
-        for(int value:nums){
-            if(check.get(value) == 1){
-                return value;
-            }
-        }
-
-        return -1;
-        
+        return result;
     }
 }
