@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AKASHA-GR/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/AKASHA-GR/LeetCode/tree/master/0389-find-the-difference) |
+| [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
 ## Math
 |  |
 | ------- |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0136-single-number) |
 | [0219-contains-duplicate-ii](https://github.com/AKASHA-GR/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0268-missing-number) |
+| [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -74,4 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/AKASHA-GR/LeetCode/tree/master/0219-contains-duplicate-ii) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
