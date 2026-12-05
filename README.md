@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0136-single-number) |
 | [0219-contains-duplicate-ii](https://github.com/AKASHA-GR/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0268-missing-number) |
+| [0495-teemo-attacking](https://github.com/AKASHA-GR/LeetCode/tree/master/0495-teemo-attacking) |
 | [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
 ## Dynamic Programming
 |  |
@@ -84,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
+## Simulation
+|  |
+| ------- |
+| [0495-teemo-attacking](https://github.com/AKASHA-GR/LeetCode/tree/master/0495-teemo-attacking) |
 <!---LeetCode Topics End-->
