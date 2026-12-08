@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0268-missing-number) |
 | [0495-teemo-attacking](https://github.com/AKASHA-GR/LeetCode/tree/master/0495-teemo-attacking) |
 | [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
+| [1929-concatenation-of-array](https://github.com/AKASHA-GR/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0495-teemo-attacking](https://github.com/AKASHA-GR/LeetCode/tree/master/0495-teemo-attacking) |
+| [1929-concatenation-of-array](https://github.com/AKASHA-GR/LeetCode/tree/master/1929-concatenation-of-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AKASHA-GR/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
