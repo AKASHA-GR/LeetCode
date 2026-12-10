@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/AKASHA-GR/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/AKASHA-GR/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0136-single-number) |
+| [0198-house-robber](https://github.com/AKASHA-GR/LeetCode/tree/master/0198-house-robber) |
 | [0219-contains-duplicate-ii](https://github.com/AKASHA-GR/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0268-missing-number) |
 | [0495-teemo-attacking](https://github.com/AKASHA-GR/LeetCode/tree/master/0495-teemo-attacking) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0118-pascals-triangle](https://github.com/AKASHA-GR/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/AKASHA-GR/LeetCode/tree/master/0119-pascals-triangle-ii) |
+| [0198-house-robber](https://github.com/AKASHA-GR/LeetCode/tree/master/0198-house-robber) |
 ## Binary Search
 |  |
 | ------- |
