@@ -12,7 +12,5 @@ class Solution {
             left++;
             right--;
         }
-
-        System.out.println(s);
     }
 }
