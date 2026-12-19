@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/AKASHA-GR/LeetCode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/AKASHA-GR/LeetCode/tree/master/0013-roman-to-integer) |
+| [0202-happy-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/AKASHA-GR/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/AKASHA-GR/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0268-missing-number) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/AKASHA-GR/LeetCode/tree/master/0013-roman-to-integer) |
 | [0171-excel-sheet-column-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0268-missing-number) |
 ## Array
 |  |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/AKASHA-GR/LeetCode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/AKASHA-GR/LeetCode/tree/master/0151-reverse-words-in-a-string) |
+| [0202-happy-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/AKASHA-GR/LeetCode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/AKASHA-GR/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AKASHA-GR/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -132,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0506-relative-ranks](https://github.com/AKASHA-GR/LeetCode/tree/master/0506-relative-ranks) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
