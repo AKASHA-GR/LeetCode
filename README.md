@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/AKASHA-GR/LeetCode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/AKASHA-GR/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/AKASHA-GR/LeetCode/tree/master/0389-find-the-difference) |
+| [1528-shuffle-string](https://github.com/AKASHA-GR/LeetCode/tree/master/1528-shuffle-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AKASHA-GR/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/AKASHA-GR/LeetCode/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/AKASHA-GR/LeetCode/tree/master/0704-binary-search) |
+| [1528-shuffle-string](https://github.com/AKASHA-GR/LeetCode/tree/master/1528-shuffle-string) |
 | [1929-concatenation-of-array](https://github.com/AKASHA-GR/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
 |  |
