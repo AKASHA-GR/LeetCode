@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/AKASHA-GR/LeetCode/tree/master/0704-binary-search) |
 | [1528-shuffle-string](https://github.com/AKASHA-GR/LeetCode/tree/master/1528-shuffle-string) |
+| [1672-richest-customer-wealth](https://github.com/AKASHA-GR/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/AKASHA-GR/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
 |  |
@@ -141,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0202-happy-number) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/AKASHA-GR/LeetCode/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
