@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/AKASHA-GR/LeetCode/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/AKASHA-GR/LeetCode/tree/master/0704-binary-search) |
+| [0766-toeplitz-matrix](https://github.com/AKASHA-GR/LeetCode/tree/master/0766-toeplitz-matrix) |
 | [1528-shuffle-string](https://github.com/AKASHA-GR/LeetCode/tree/master/1528-shuffle-string) |
 | [1572-matrix-diagonal-sum](https://github.com/AKASHA-GR/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/AKASHA-GR/LeetCode/tree/master/1672-richest-customer-wealth) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0766-toeplitz-matrix](https://github.com/AKASHA-GR/LeetCode/tree/master/0766-toeplitz-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/AKASHA-GR/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/AKASHA-GR/LeetCode/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
