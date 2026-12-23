@@ -4,36 +4,37 @@ class Solution {
 
         List<Integer> result = new ArrayList<>();
 
-        int rowMin = 0, rowMax = matrix.length - 1;
-        int colMin = 0, colMax = matrix[0].length - 1;
+        int rowBegin = 0;
+        int rowEnd = matrix.length - 1;
+        int colBegin = 0;
+        int colEnd = matrix[0].length - 1;
 
-        int total = matrix.length * matrix[0].length;
+        while(rowBegin <= rowEnd && colBegin <= colEnd){
 
-        while (result.size() < total) {
-
-            // 1. Left to Right
-            for (int col = colMin; col <= colMax && result.size() < total; col++) {
-                result.add(matrix[rowMin][col]);
+            for(int j = colBegin; j <= colEnd; j++){
+                result.add(matrix[rowBegin][j]); 
             }
-            rowMin++;
+            rowBegin++;
 
-            // 2. Top to Bottom
-            for (int row = rowMin; row <= rowMax && result.size() < total; row++) {
-                result.add(matrix[row][colMax]);
+            for(int j = rowBegin; j <= rowEnd; j++){
+                result.add(matrix[j][colEnd]);
             }
-            colMax--;
+            colEnd--;
 
-            // 3. Right to Left
-            for (int col = colMax; col >= colMin && result.size() < total; col--) {
-                result.add(matrix[rowMax][col]);
+            if(rowBegin <= rowEnd){
+                for(int j = colEnd; j >=colBegin ; j--){
+                result.add(matrix[rowEnd][j]);
+                }
+            rowEnd--;
             }
-            rowMax--;
+            
+            if(colBegin <= colEnd){
+                for(int j = rowEnd; j >= rowBegin; j--){
+                result.add(matrix[j][colBegin]);
+                }
+            colBegin++;
+            }
 
-            // 4. Bottom to Top
-            for (int row = rowMax; row >= rowMin && result.size() < total; row--) {
-                result.add(matrix[row][colMin]);
-            }
-            colMin++;
         }
 
         return result;
