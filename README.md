@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/AKASHA-GR/LeetCode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/AKASHA-GR/LeetCode/tree/master/0035-search-insert-position) |
+| [0054-spiral-matrix](https://github.com/AKASHA-GR/LeetCode/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/AKASHA-GR/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/AKASHA-GR/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0136-single-number) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/AKASHA-GR/LeetCode/tree/master/0054-spiral-matrix) |
 | [0495-teemo-attacking](https://github.com/AKASHA-GR/LeetCode/tree/master/0495-teemo-attacking) |
 | [1929-concatenation-of-array](https://github.com/AKASHA-GR/LeetCode/tree/master/1929-concatenation-of-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AKASHA-GR/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/AKASHA-GR/LeetCode/tree/master/0054-spiral-matrix) |
 | [0766-toeplitz-matrix](https://github.com/AKASHA-GR/LeetCode/tree/master/0766-toeplitz-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/AKASHA-GR/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/AKASHA-GR/LeetCode/tree/master/1672-richest-customer-wealth) |
