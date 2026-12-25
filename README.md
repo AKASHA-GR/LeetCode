@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/AKASHA-GR/LeetCode/tree/master/0704-binary-search) |
 | [0766-toeplitz-matrix](https://github.com/AKASHA-GR/LeetCode/tree/master/0766-toeplitz-matrix) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/AKASHA-GR/LeetCode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1528-shuffle-string](https://github.com/AKASHA-GR/LeetCode/tree/master/1528-shuffle-string) |
 | [1572-matrix-diagonal-sum](https://github.com/AKASHA-GR/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/AKASHA-GR/LeetCode/tree/master/1672-richest-customer-wealth) |
