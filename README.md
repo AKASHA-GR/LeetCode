@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/AKASHA-GR/LeetCode/tree/master/0495-teemo-attacking) |
 | [0506-relative-ranks](https://github.com/AKASHA-GR/LeetCode/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/AKASHA-GR/LeetCode/tree/master/0561-array-partition) |
+| [0682-baseball-game](https://github.com/AKASHA-GR/LeetCode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/AKASHA-GR/LeetCode/tree/master/0704-binary-search) |
 | [0766-toeplitz-matrix](https://github.com/AKASHA-GR/LeetCode/tree/master/0766-toeplitz-matrix) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/AKASHA-GR/LeetCode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/AKASHA-GR/LeetCode/tree/master/0054-spiral-matrix) |
 | [0495-teemo-attacking](https://github.com/AKASHA-GR/LeetCode/tree/master/0495-teemo-attacking) |
+| [0682-baseball-game](https://github.com/AKASHA-GR/LeetCode/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/AKASHA-GR/LeetCode/tree/master/1929-concatenation-of-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AKASHA-GR/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3894-traffic-signal-color](https://github.com/AKASHA-GR/LeetCode/tree/master/3894-traffic-signal-color) |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AKASHA-GR/LeetCode/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/AKASHA-GR/LeetCode/tree/master/0682-baseball-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AKASHA-GR/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
