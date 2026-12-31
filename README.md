@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/AKASHA-GR/LeetCode/tree/master/0013-roman-to-integer) |
 | [0171-excel-sheet-column-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/AKASHA-GR/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/AKASHA-GR/LeetCode/tree/master/0268-missing-number) |
 | [3894-traffic-signal-color](https://github.com/AKASHA-GR/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Array
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/AKASHA-GR/LeetCode/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/AKASHA-GR/LeetCode/tree/master/0258-add-digits) |
 | [0495-teemo-attacking](https://github.com/AKASHA-GR/LeetCode/tree/master/0495-teemo-attacking) |
 | [0682-baseball-game](https://github.com/AKASHA-GR/LeetCode/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/AKASHA-GR/LeetCode/tree/master/1929-concatenation-of-array) |
@@ -173,4 +175,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AKASHA-GR/LeetCode/tree/master/0005-longest-palindromic-substring) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/AKASHA-GR/LeetCode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
