@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/AKASHA-GR/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/AKASHA-GR/LeetCode/tree/master/0389-find-the-difference) |
 | [1528-shuffle-string](https://github.com/AKASHA-GR/LeetCode/tree/master/1528-shuffle-string) |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/AKASHA-GR/LeetCode/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AKASHA-GR/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3894-traffic-signal-color](https://github.com/AKASHA-GR/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/AKASHA-GR/LeetCode/tree/master/0495-teemo-attacking) |
 | [0682-baseball-game](https://github.com/AKASHA-GR/LeetCode/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/AKASHA-GR/LeetCode/tree/master/1929-concatenation-of-array) |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/AKASHA-GR/LeetCode/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AKASHA-GR/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3894-traffic-signal-color](https://github.com/AKASHA-GR/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Stack
